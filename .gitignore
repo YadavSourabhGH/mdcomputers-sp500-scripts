@@ -1,0 +1,9 @@
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Scraped outputs
+*.csv
+*.json
+!requirements.txt
